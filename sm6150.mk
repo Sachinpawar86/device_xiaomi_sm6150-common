@@ -187,6 +187,11 @@ PRODUCT_PACKAGES += \
     LunarisDolby
 endif
 
+ifeq ($(TARGET_INCLUDES_DolbyVision),true)
+PRODUCT_PACKAGES += \
+    DolbyVisionOverlay
+endif
+
 # DRM
 PRODUCT_PACKAGES += \
     android.hardware.drm@1.3 \

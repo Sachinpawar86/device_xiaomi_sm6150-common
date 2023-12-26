@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Whether to override supported HDR types for Dolby Vision at boot -->
+    <bool name="config_enableDolbyVision">false</bool>
+</resources>
