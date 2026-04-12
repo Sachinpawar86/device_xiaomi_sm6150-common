@@ -56,6 +56,12 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(COMMON_PATH)/configs/manifests/f
 DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix.xml
 DEVICE_MANIFEST_FILE += $(COMMON_PATH)/configs/manifests/manifest.xml
 
+ifeq ($(TARGET_INCLUDES_DolbyVision),true)
+DEVICE_MANIFEST_FILE += $(COMMON_PATH)/configs/manifests/vision/c2_manifest_vendor.xml
+else
+DEVICE_MANIFEST_FILE += $(COMMON_PATH)/configs/manifests/c2_manifest_vendor.xml
+endif
+
 # Kernel
 ifeq ($(PRODUCT_VIRTUAL_AB_OTA),true)
 BOARD_BOOT_HEADER_VERSION := 3
